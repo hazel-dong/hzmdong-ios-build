@@ -1,0 +1,22 @@
+name: HZMDong
+options:
+  bundleIdPrefix: com.hzmdong
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  HZMDong:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Resources
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hzmdong.pet
+        PRODUCT_NAME: HZMDong
+        INFOPLIST_FILE: Sources/Info.plist
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+        CODE_SIGNING_ALLOWED: NO
